@@ -1,0 +1,17 @@
+{
+  "Flow Matching (r=t always)": {
+    "1-step SWD": 0.9358,
+    "2-step SWD": 0.4349,
+    "4-step SWD": 0.216
+  },
+  "MeanFlow (25% r!=t)": {
+    "1-step SWD": 0.0305,
+    "2-step SWD": 0.0317,
+    "4-step SWD": 0.0223
+  },
+  "MeanFlow (100% r!=t)": {
+    "1-step SWD": 0.0383,
+    "2-step SWD": 0.032,
+    "4-step SWD": 0.0257
+  }
+}

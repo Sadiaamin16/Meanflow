@@ -1,0 +1,10 @@
+# checkpoints and data
+*.pt
+*.pth
+*.ckpt
+data/
+# python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
