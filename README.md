@@ -63,11 +63,16 @@ With one step, Flow Matching collapses to a blurry average while MeanFlow alread
 
 ![toy checkerboard](results/toy/toy_checkerboard.png)
 
-**MNIST (class-conditional, one-step CFG).** Trained 10k steps on a Colab T4 (batch 32; batch 128 ran out of memory).
-One-step (1-NFE) samples are clear, recognisable digits. A small CPU sanity run (6k steps, tiny DiT) is in
-`results/mnist_cpu_demo/`:
+**MNIST (class-conditional, one-step CFG).** Trained 10k steps on a Colab T4 GPU (batch 32, since batch 128 ran
+out of memory; about 80 minutes). Each column is one class. With a single network call (1-NFE) the samples are
+already clear, recognisable digits of the requested class. Grids at 5k and 10k steps (1-NFE and 2-NFE) and the
+training log are in `results/mnist_colab/`.
 
-![MNIST 1-step samples, CPU demo](results/mnist_cpu_demo/samples_0006000_1nfe.png)
+| 1 step (1-NFE), 10k steps | 2 steps (2-NFE), 10k steps |
+| --- | --- |
+| ![MNIST 1-step](results/mnist_colab/samples_0010000_1nfe.png) | ![MNIST 2-step](results/mnist_colab/samples_0010000_2nfe.png) |
+
+A smaller CPU sanity run (6k steps, tiny DiT) is in `results/mnist_cpu_demo/`.
 
 **CIFAR-10 (class-conditional).** Trained for about 10k steps on Colab (the run was stopped by the Colab GPU limit).
 Sample grids will be added to `results/` later. FID has not been computed yet; at this scale it will be far from the
