@@ -74,9 +74,17 @@ training log are in `results/mnist_colab/`.
 
 A smaller CPU sanity run (6k steps, tiny DiT) is in `results/mnist_cpu_demo/`.
 
-**CIFAR-10 (class-conditional).** Trained for about 10k steps on Colab (the run was stopped by the Colab GPU limit).
-Sample grids will be added to `results/` later. FID has not been computed yet; at this scale it will be far from the
-paper's numbers, which come from much longer training.
+**CIFAR-10 (class-conditional, one-step CFG).** Trained 10k steps on a Colab T4 GPU (batch 32, about 80 minutes;
+a planned 15k-step run was cut short by Colab's GPU limit, so the step-10k checkpoint is used). Each column is one
+class (airplane, automobile, bird, cat, deer, dog, frog, horse, ship, truck). After this very short run the 1-step
+samples are blurry but already show recognisable class structure: sky and water scenes, vehicles, and animals on
+grass. This is a tiny fraction of the paper's CIFAR-10 training (a larger U-Net trained far longer), so image quality
+is far below the paper's, and FID has not been computed. Grids at 5k and 10k steps and the log are in
+`results/cifar_colab/`.
+
+| 1 step (1-NFE), 10k steps | 2 steps (2-NFE), 10k steps |
+| --- | --- |
+| ![CIFAR-10 1-step](results/cifar_colab/samples_0010000_1nfe.png) | ![CIFAR-10 2-step](results/cifar_colab/samples_0010000_2nfe.png) |
 
 Model checkpoints (`*.pt`) are not included in the repository.
 
